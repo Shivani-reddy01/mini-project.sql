@@ -1,0 +1,28 @@
+{
+    "builtinAds": [],
+    "preloads": [
+        {
+            "name": "BIN",
+            "count": 100
+        }
+    ],
+    "postions": [],
+    "placements": [
+        {
+            "name": "LauncherBottom",
+            "units": "BIN,BIN,BIN,BIN,BIN,BIN,BIN"
+        },
+        {
+            "name": "AppStoreSearch",
+            "units": "BIN,BIN,BIN,BIN,BIN,BIN"
+        },
+        {
+            "name": "AppStoreMain",
+            "units": "BIN,BIN,BIN,BIN,BIN,BIN"
+        },
+        {
+            "name": "AppStoreDetail",
+            "units": "BIN"
+        }
+    ]
+}
